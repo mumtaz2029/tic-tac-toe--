@@ -4,7 +4,7 @@ This project is a Java Tic Tac Toe web application prepared for end-to-end DevOp
 
 ## Tech Stack
 
-- Java 11
+- Java 21
 - Maven
 - Servlet API
 - JUnit 5
