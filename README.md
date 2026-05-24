@@ -2,7 +2,7 @@
 
 This project is a Java Tic Tac Toe web application prepared for end-to-end DevOps CI/CD practice. It builds with Maven, produces a WAR file, exposes web endpoints, and is ready to be used by Jenkins, SonarQube, Nexus, Tomcat, and AWS S3 artifact stages.
 
-## Tech Stack
+## Tech Stack :
 
 - Java 21
 - Maven
